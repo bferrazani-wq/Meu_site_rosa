@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(to bottom, #e669b2, #c77bda, #6285f8);
+
+    font-family:'parisienne', cursive;
+    text-align:center;
+}
+
+h1{
+    color: #e89feb;
+}
+
+img{
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgb(235, 147, 216);
+
+}
+
+video{
+    border-radius: 20px;
+    box-shadow: 0 0 30px #6685eb;
+    margin: 20px;
+}
+
+body::before{
+    content:"";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(#ffe6f2 1px, transparent 1px);
+
+    background-size: 50px 50px, 100px 100px;
+    animation: estrelas 10s linear infinite;
+
+}
+
+@keyframes estrelas{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(50px);
+    }
+}
